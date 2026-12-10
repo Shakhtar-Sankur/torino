@@ -1,12 +1,12 @@
 {
- "both": 1991,
- "date": "2026-12-09",
- "esa": 2222,
- "esa_list_updated_utc": "2026-12-09 03:49",
- "esa_only": 231,
+ "both": 1993,
+ "date": "2026-12-10",
+ "esa": 2225,
+ "esa_list_updated_utc": "2026-12-10 06:21",
+ "esa_only": 232,
  "ip_disagree_10x": 297,
- "jpl": 2265,
- "jpl_only": 274,
- "objects": 2496,
+ "jpl": 2269,
+ "jpl_only": 276,
+ "objects": 2501,
  "torino_scale_differs": 0
 }
